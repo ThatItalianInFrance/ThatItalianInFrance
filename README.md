@@ -63,12 +63,3 @@ I enjoy exploring topics such as:
 I'm naturally curious and constantly learning new technologies, tools, and paradigms that help build **better software and smarter systems**.
 
 ---
-## 📊 GitHub Stats
-
-![Filippo's GitHub stats](https://github-readme-stats.vercel.app/api?username=ThatItalianInFrance&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ThatItalianInFrance&layout=compact&theme=tokyonight)
-
-## 📈 Activity Graph
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ThatItalianInFrance&theme=dracula)
